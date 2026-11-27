@@ -1,0 +1,52 @@
+/* Спільне оформлення та висота блоків для всіх трьох макетів. */
+* {box-sizing: border-box;}
+body {margin: 0; background: white;}
+.wrapper {
+    --row: max(64px, calc((100vh - 18px) / 7));
+    --header: var(--row);
+    --small: var(--row);
+    --green: var(--row);
+    --yellow: var(--row);
+    --gray: var(--row);
+    --footer: var(--row);
+    --left-width: 0.6;
+    --main-width: 0.75;
+    min-height: 100vh;
+}
+.block {border: 1px solid #FFFFFF;}
+.blue {background: #5B9BD5; height: var(--header);}
+.cyan {background: #5BD1D1; height: var(--small);}
+.red {background: #E16B6B; height: var(--small);}
+.green {background: #31A475; height: var(--green);}
+.yellow {background: #FFC000; height: var(--yellow);}
+.gray {background: #6E7D82; height: var(--gray);}
+.orange {background: #C55A11; height: var(--footer);}
+
+/* Від 500 px: блакитний та червоний блоки в одному рядку. */
+@media (min-width: 500px) {
+    .wrapper {--row: max(64px, calc((100vh - 15px) / 6));}
+}
+/* Від 750 px: жовтий блок праворуч від центральної групи. */
+@media (min-width: 750px) {
+    .wrapper {
+        --row: max(64px, calc((100vh - 12px) / 5));
+        --yellow: calc(var(--small) + var(--green) + 3px);
+    }
+}
+/* Від 950 px: сірий блок праворуч від основної частини. */
+@media (min-width: 950px) {
+    .wrapper {
+        --row: max(64px, calc((100vh - 9px) / 4));
+        --gray: calc(var(--header) + var(--small) + var(--green) + 6px);
+    }
+}
+/* Від 1200 px: пропорції макета зі слайда. */
+@media (min-width: 1200px) {
+    .wrapper {
+        --main-width: 0.8;
+        --header: max(64px, calc((100vh - 9px) * 0.31));
+        --small: max(64px, calc((100vh - 9px) * 0.22));
+        --green: max(64px, calc((100vh - 9px) * 0.27));
+        --footer: max(64px, calc((100vh - 9px) * 0.20));
+    }
+}

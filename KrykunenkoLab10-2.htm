@@ -1,0 +1,47 @@
+<!DOCTYPE HTML>
+<HTML LANG="uk">
+<HEAD>
+    <TITLE>Лабораторна робота №10 – Flexbox</TITLE>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <LINK REL="stylesheet" HREF="common.css">
+    <STYLE>
+        .wrapper, .top, .main, .middle, .left, .pair {display: flex; flex-direction: column; gap: 3px;}
+        @media (min-width: 500px) {
+            .pair {flex-direction: row;}
+            .cyan, .red {flex: 1;}
+        }
+        @media (min-width: 750px) {
+            .middle {flex-direction: row;}
+            .left {flex: 0 0 calc((100% - 3px) * var(--left-width));}
+            .yellow {flex: 1;}
+        }
+        @media (min-width: 950px) {
+            .top {flex-direction: row;}
+            .main {flex: 0 0 calc((100% - 3px) * var(--main-width));}
+            .gray {flex: 1;}
+        }
+    </STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="wrapper">
+    <DIV CLASS="top">
+        <DIV CLASS="main">
+            <DIV CLASS="block blue"></DIV>
+            <DIV CLASS="middle">
+                <DIV CLASS="left">
+                    <DIV CLASS="pair">
+                        <DIV CLASS="block cyan"></DIV>
+                        <DIV CLASS="block red"></DIV>
+                    </DIV>
+                    <DIV CLASS="block green"></DIV>
+                </DIV>
+                <DIV CLASS="block yellow"></DIV>
+            </DIV>
+        </DIV>
+        <DIV CLASS="block gray"></DIV>
+    </DIV>
+    <DIV CLASS="block orange"></DIV>
+</DIV>
+</BODY>
+</HTML>

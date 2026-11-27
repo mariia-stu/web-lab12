@@ -1,0 +1,43 @@
+<!DOCTYPE HTML>
+<HTML LANG="uk">
+<HEAD>
+    <TITLE>Лабораторна робота №10 – Grid</TITLE>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <LINK REL="stylesheet" HREF="common.css">
+    <STYLE>
+        .wrapper, .top, .main, .middle, .left, .pair {display: grid; grid-template-columns: 1fr; gap: 3px;}
+        .wrapper {align-content: start;}
+        @media (min-width: 500px) {
+            .pair {grid-template-columns: 1fr 1fr;}
+        }
+        @media (min-width: 750px) {
+            .middle {grid-template-columns: calc((100% - 3px) * var(--left-width)) 1fr;}
+        }
+        @media (min-width: 950px) {
+            .top {grid-template-columns: calc((100% - 3px) * var(--main-width)) 1fr;}
+        }
+    </STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="wrapper">
+    <DIV CLASS="top">
+        <DIV CLASS="main">
+            <DIV CLASS="block blue"></DIV>
+            <DIV CLASS="middle">
+                <DIV CLASS="left">
+                    <DIV CLASS="pair">
+                        <DIV CLASS="block cyan"></DIV>
+                        <DIV CLASS="block red"></DIV>
+                    </DIV>
+                    <DIV CLASS="block green"></DIV>
+                </DIV>
+                <DIV CLASS="block yellow"></DIV>
+            </DIV>
+        </DIV>
+        <DIV CLASS="block gray"></DIV>
+    </DIV>
+    <DIV CLASS="block orange"></DIV>
+</DIV>
+</BODY>
+</HTML>

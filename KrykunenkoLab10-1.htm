@@ -1,0 +1,46 @@
+<!DOCTYPE HTML>
+<HTML LANG="uk">
+<HEAD>
+    <TITLE>Лабораторна робота №10 – Float</TITLE>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <LINK REL="stylesheet" HREF="common.css">
+    <STYLE>
+        .top::after, .middle::after, .pair::after {content: ""; display: block; clear: both;}
+        .top, .main, .blue, .left, .pair, .cyan {margin-bottom: 3px;}
+        @media (min-width: 500px) {
+            .cyan, .red {float: left; width: calc((100% - 3px) / 2);}
+            .cyan {margin-right: 3px; margin-bottom: 0;}
+        }
+        @media (min-width: 750px) {
+            .left {float: left; width: calc((100% - 3px) * var(--left-width)); margin-right: 3px; margin-bottom: 0;}
+            .yellow {float: left; width: calc((100% - 3px) * (1 - var(--left-width)));}
+        }
+        @media (min-width: 950px) {
+            .main {float: left; width: calc((100% - 3px) * var(--main-width)); margin-right: 3px; margin-bottom: 0;}
+            .gray {float: left; width: calc((100% - 3px) * (1 - var(--main-width)));}
+        }
+    </STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="wrapper">
+    <DIV CLASS="top">
+        <DIV CLASS="main">
+            <DIV CLASS="block blue"></DIV>
+            <DIV CLASS="middle">
+                <DIV CLASS="left">
+                    <DIV CLASS="pair">
+                        <DIV CLASS="block cyan"></DIV>
+                        <DIV CLASS="block red"></DIV>
+                    </DIV>
+                    <DIV CLASS="block green"></DIV>
+                </DIV>
+                <DIV CLASS="block yellow"></DIV>
+            </DIV>
+        </DIV>
+        <DIV CLASS="block gray"></DIV>
+    </DIV>
+    <DIV CLASS="block orange"></DIV>
+</DIV>
+</BODY>
+</HTML>
