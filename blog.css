@@ -1,0 +1,29 @@
+* {box-sizing: border-box;}
+body {margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: Arial, sans-serif; color: #222; background: #fff;}
+header {background: #409fe8; border-bottom: 2px solid #ef5548; padding: 8px 2%; display: flex; justify-content: space-between; align-items: center; gap: 12px;}
+header h1 {font-size: 24px; margin: 0; color: #111;}
+header p {font-size: 14px; font-weight: bold; color: white; margin: 0 0 0 20px;}
+nav a, nav span {color: #111; font-size: 14px; margin-left: 12px; text-decoration: none;}
+nav a:hover {text-decoration: underline;}
+main {flex: 1; padding: 16px;}
+footer {background: #263238; color: white; text-align: center; padding: 28px 10px; font-size: 12px;}
+.registration {width: 320px; max-width: 100%; margin: 0 auto; border: 1px solid #aaa; background: #fafafa;}
+.registration h2 {margin: 0; padding: 9px; font-size: 16px; text-align: center; color: white; background: #409fe8;}
+form {padding: 14px;}
+form label {display: block; font-size: 12px; margin: 0 0 5px;}
+form input, form select {width: 100%; height: 29px; border: 1px solid #d5d5d5; background: white; padding: 4px 8px; margin-bottom: 12px;}
+.actions {text-align: right;}
+.actions button {font-size: 14px; padding: 4px 7px; cursor: pointer;}
+.home {max-width: 950px; margin: auto;}
+.home li {margin: 12px 0;}
+.commands {max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;}
+.commands h2 {font-size: 20px; margin: 0 0 10px;}
+.commands section {margin-bottom: 24px;}
+.commands p {font-size: 14px; margin: 0 0 4px;}
+.commands code {display: block; font-weight: bold; font-size: 13px; overflow-wrap: anywhere; margin-bottom: 12px;}
+.create h2, .observe h2 {color: #478da7;}
+.branches h2 {color: #80ae28;}
+.change h2 {color: #5c922d;}
+.sync h2, .finally h2 {color: #d54d18;}
+@media (max-width: 900px) {.commands {grid-template-columns: repeat(2, minmax(0, 1fr));}}
+@media (max-width: 500px) {header {flex-wrap: wrap;} .commands {grid-template-columns: 1fr;}}

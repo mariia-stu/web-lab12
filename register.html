@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<HTML LANG="uk">
+<HEAD>
+    <TITLE>Реєстрація користувача</TITLE>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <LINK REL="stylesheet" HREF="blog.css">
+</HEAD>
+<BODY>
+<HEADER>
+    <DIV><H1>Мій особистий блог</H1><P>Марія Крикуненко</P></DIV>
+    <NAV><A HREF="index.html">Головна</A><SPAN>Вхід</SPAN><A HREF="register.html">Реєстрація</A></NAV>
+</HEADER>
+<MAIN>
+    <DIV CLASS="registration">
+        <H2>Реєстрація користувача</H2>
+        <FORM ACTION="#" METHOD="POST" ONSUBMIT="alert('Демонстраційна форма. Дані не надсилаються.'); return false;">
+            <LABEL FOR="surname">Прізвище</LABEL>
+            <INPUT TYPE="text" ID="surname" NAME="surname" REQUIRED>
+            <LABEL FOR="firstname">Ім’я</LABEL>
+            <INPUT TYPE="text" ID="firstname" NAME="firstname" REQUIRED>
+            <LABEL FOR="login">Логін</LABEL>
+            <INPUT TYPE="text" ID="login" NAME="login" REQUIRED>
+            <LABEL FOR="group">Навчальна група</LABEL>
+            <SELECT ID="group" NAME="group">
+                <OPTION VALUE="301-TN">301-ТН</OPTION>
+                <OPTION VALUE="302-TN">302-ТН</OPTION>
+                <OPTION VALUE="303-TN">303-ТН</OPTION>
+            </SELECT>
+            <LABEL FOR="password">Пароль</LABEL>
+            <INPUT TYPE="password" ID="password" NAME="password" REQUIRED>
+            <LABEL FOR="confirm">Підтвердження пароля</LABEL>
+            <INPUT TYPE="password" ID="confirm" NAME="confirm" REQUIRED>
+            <DIV CLASS="actions"><BUTTON TYPE="submit">Зареєструватись</BUTTON></DIV>
+        </FORM>
+    </DIV>
+</MAIN>
+<FOOTER>© Всі права захищені.<BR>Розробниця: студентка групи 301-ТН Крикуненко М.С.</FOOTER>
+</BODY>
+</HTML>
