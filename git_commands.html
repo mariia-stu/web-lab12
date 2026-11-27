@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+<HTML LANG="uk">
+<HEAD>
+    <TITLE>Команди Git</TITLE>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <LINK REL="stylesheet" HREF="blog.css">
+</HEAD>
+<BODY>
+<HEADER>
+    <DIV><H1>Мій особистий блог</H1><P>Марія Крикуненко</P></DIV>
+    <NAV><A HREF="index.html">Головна</A><SPAN>Вхід</SPAN><A HREF="register.html">Реєстрація</A></NAV>
+</HEADER>
+<MAIN>
+    <DIV CLASS="commands">
+        <DIV>
+            <SECTION CLASS="create">
+                <H2>Create a Repository</H2>
+                <P>Створити локальний репозиторій</P>
+                <CODE>$ git init [project name]</CODE>
+                <P>Клонувати існуючий репозиторій</P>
+                <CODE>$ git clone my_url</CODE>
+            </SECTION>
+            <SECTION CLASS="observe">
+                <H2>Observe your Repository</H2>
+                <P>Показати стан файлів</P>
+                <CODE>$ git status</CODE>
+                <P>Показати незапідготовлені зміни</P>
+                <CODE>$ git diff</CODE>
+                <P>Показати підготовлені зміни</P>
+                <CODE>$ git diff --cached</CODE>
+                <P>Показати всі зміни від останнього коміту</P>
+                <CODE>$ git diff HEAD</CODE>
+                <P>Порівняти два коміти</P>
+                <CODE>$ git diff commit1 commit2</CODE>
+                <P>Показати авторів і дати змін рядків</P>
+                <CODE>$ git blame [file]</CODE>
+                <P>Показати файл у певному коміті</P>
+                <CODE>$ git show [commit]:[file]</CODE>
+                <P>Показати історію комітів</P>
+                <CODE>$ git log</CODE>
+                <P>Історія змін файла або каталогу</P>
+                <CODE>$ git log -p [file/directory]</CODE>
+            </SECTION>
+        </DIV>
+        <DIV>
+            <SECTION CLASS="branches">
+                <H2>Working with Branches</H2>
+                <P>Показати локальні гілки</P>
+                <CODE>$ git branch</CODE>
+                <P>Показати всі гілки</P>
+                <CODE>$ git branch -av</CODE>
+                <P>Перейти до гілки</P>
+                <CODE>$ git checkout my_branch</CODE>
+                <P>Створити гілку</P>
+                <CODE>$ git branch new_branch</CODE>
+                <P>Видалити об’єднану гілку</P>
+                <CODE>$ git branch -d my_branch</CODE>
+                <P>Об’єднати branch_a з branch_b</P>
+                <CODE>$ git checkout branch_b<BR>$ git merge branch_a</CODE>
+                <P>Створити тег поточного коміту</P>
+                <CODE>$ git tag my_tag</CODE>
+            </SECTION>
+        </DIV>
+        <DIV>
+            <SECTION CLASS="change">
+                <H2>Make a change</H2>
+                <P>Підготувати файл до коміту</P>
+                <CODE>$ git add [file]</CODE>
+                <P>Підготувати зміни в поточному каталозі</P>
+                <CODE>$ git add .</CODE>
+                <P>Зафіксувати підготовлені зміни</P>
+                <CODE>$ git commit -m &quot;commit message&quot;</CODE>
+                <P>Зафіксувати зміни відстежуваних файлів</P>
+                <CODE>$ git commit -am &quot;commit message&quot;</CODE>
+                <P>Прибрати файл з індексу</P>
+                <CODE>$ git reset [file]</CODE>
+                <P>Скинути незбережені відстежувані зміни (обережно!)</P>
+                <CODE>$ git reset --hard</CODE>
+            </SECTION>
+        </DIV>
+        <DIV>
+            <SECTION CLASS="sync">
+                <H2>Synchronize</H2>
+                <P>Отримати зміни без об’єднання</P>
+                <CODE>$ git fetch</CODE>
+                <P>Отримати й інтегрувати зміни</P>
+                <CODE>$ git pull</CODE>
+                <P>Отримати зміни та виконати rebase</P>
+                <CODE>$ git pull --rebase</CODE>
+                <P>Надіслати локальні коміти</P>
+                <CODE>$ git push</CODE>
+            </SECTION>
+            <SECTION CLASS="finally">
+                <H2>Finally!</H2>
+                <P>Відкрити довідку команди</P>
+                <CODE>$ git command --help</CODE>
+                <P>Довідка: <A HREF="https://git-scm.com/docs">Git documentation</A></P>
+            </SECTION>
+        </DIV>
+    </DIV>
+</MAIN>
+<FOOTER>© Всі права захищені.<BR>Розробниця: студентка групи 301-ТН Крикуненко М.С.</FOOTER>
+</BODY>
+</HTML>
